@@ -1,0 +1,183 @@
+{
+  "system_info": {
+    "app_name": "SIM-TKJ Inventaris",
+    "lab_name": "Lab Komputer & Jaringan Terpadu",
+    "school_dept": "Teknik Komputer & Jaringan (TKJ)",
+    "student_name": "M. Arsya'fin",
+    "student_class": "12 TKJ 2",
+    "student_number": "19",
+    "academic_year": "2026/2027",
+    "theme": "Minimalist Clean SaaS",
+    "accent_color": "Tosca Emerald"
+  },
+  "items": [
+    {
+      "id": "TKJ-001",
+      "kode_aset": "TKJ/RTR/23/001",
+      "nama_alat": "MikroTik Cloud Core Router CCR1009-7G-1C-1S+",
+      "kategori": "Router",
+      "merk": "MikroTik",
+      "lokasi": "Rak Utama - U12",
+      "tahun": 2023,
+      "kondisi": "Baik",
+      "jumlah": 2,
+      "keterangan": "Core Gateway Lab TKJ, 7 Gigabit LAN, 1 Combo SFP, 1 SFP+ 10G"
+    },
+    {
+      "id": "TKJ-002",
+      "kode_aset": "TKJ/SWT/22/002",
+      "nama_alat": "Cisco Catalyst 2960-X 24 GigE PoE+ 4x1G SFP",
+      "kategori": "Switch",
+      "merk": "Cisco",
+      "lokasi": "Rak 01 - U10",
+      "tahun": 2022,
+      "kondisi": "Baik",
+      "jumlah": 4,
+      "keterangan": "Managed Switch Distribution Layer, VLAN ID 10-50, PoE Active"
+    },
+    {
+      "id": "TKJ-003",
+      "kode_aset": "TKJ/RTR/21/003",
+      "nama_alat": "Cisco 2911 Integrated Services Router (ISR)",
+      "kategori": "Router",
+      "merk": "Cisco",
+      "lokasi": "Rak 01 - U06",
+      "tahun": 2021,
+      "kondisi": "Baik",
+      "jumlah": 3,
+      "keterangan": "Simulasi Routing BGP & OSPF, Modul HWIC 2T Serial terpasang"
+    },
+    {
+      "id": "TKJ-004",
+      "kode_aset": "TKJ/RTR/23/004",
+      "nama_alat": "MikroTik RB750Gr3 (hEX) Dual Core Gigabit",
+      "kategori": "Router",
+      "merk": "MikroTik",
+      "lokasi": "Meja Praktek 01-06",
+      "tahun": 2023,
+      "kondisi": "Baik",
+      "jumlah": 12,
+      "keterangan": "Routerboard praktek harian siswa, Hotspot & Bandwidth Limiter"
+    },
+    {
+      "id": "TKJ-005",
+      "kode_aset": "TKJ/WAP/23/005",
+      "nama_alat": "Ubiquiti UniFi AP AC Pro Dual-Band 3x3 MIMO",
+      "kategori": "Wireless AP",
+      "merk": "Ubiquiti",
+      "lokasi": "Plafon Lab Barat",
+      "tahun": 2023,
+      "kondisi": "Baik",
+      "jumlah": 2,
+      "keterangan": "SSID Guru & Siswa, Controller Cloud Managed, Tx Power 22dBm"
+    },
+    {
+      "id": "TKJ-006",
+      "kode_aset": "TKJ/SRV/22/006",
+      "nama_alat": "Server Dell PowerEdge R440 Xeon Silver 16-Core",
+      "kategori": "Server",
+      "merk": "Dell",
+      "lokasi": "Rak Server - U20",
+      "tahun": 2022,
+      "kondisi": "Baik",
+      "jumlah": 1,
+      "keterangan": "Host Proxmox VE 8, Virtualisasi Server Debian, DNS, Web, Mail"
+    },
+    {
+      "id": "TKJ-007",
+      "kode_aset": "TKJ/FOB/23/007",
+      "nama_alat": "Fujikura 70S+ Core Alignment Fusion Splicer",
+      "kategori": "Alat Fiber Optik",
+      "merk": "Fujikura",
+      "lokasi": "Lemari Khusus FO - Box 1",
+      "tahun": 2023,
+      "kondisi": "Baik",
+      "jumlah": 1,
+      "keterangan": "Praktek Penyambungan Fiber Single-mode / Multi-mode, Loss < 0.02dB"
+    },
+    {
+      "id": "TKJ-008",
+      "kode_aset": "TKJ/FOB/24/008",
+      "nama_alat": "Optical Time Domain Reflectometer (OTDR) Touchscreen",
+      "kategori": "Alat Fiber Optik",
+      "merk": "Tribrer",
+      "lokasi": "Lemari Khusus FO - Box 2",
+      "tahun": 2024,
+      "kondisi": "Baik",
+      "jumlah": 1,
+      "keterangan": "Pengujian redaman serat optik, rentang dinamis 32dB, event dead zone 1.5m"
+    },
+    {
+      "id": "TKJ-009",
+      "kode_aset": "TKJ/SWT/23/009",
+      "nama_alat": "MikroTik Cloud Router Switch CRS326-24G-2S+RM",
+      "kategori": "Switch",
+      "merk": "MikroTik",
+      "lokasi": "Rak 02 - U14",
+      "tahun": 2023,
+      "kondisi": "Baik",
+      "jumlah": 2,
+      "keterangan": "Dual Boot SwOS/RouterOS, 2 Port SFP+ 10G Uplink ke Core"
+    },
+    {
+      "id": "TKJ-010",
+      "kode_aset": "TKJ/RTR/20/010",
+      "nama_alat": "Cisco 1941 Modular Router Gigabit",
+      "kategori": "Router",
+      "merk": "Cisco",
+      "lokasi": "Rak 02 - U04",
+      "tahun": 2020,
+      "kondisi": "Rusak Ringan",
+      "jumlah": 2,
+      "keterangan": "Kipas internal pendingin berbunyi bising, modul WIC normal"
+    },
+    {
+      "id": "TKJ-011",
+      "kode_aset": "TKJ/WAP/21/011",
+      "nama_alat": "TP-Link CPE210 2.4GHz 300Mbps Outdoor CPE",
+      "kategori": "Wireless AP",
+      "merk": "TP-Link",
+      "lokasi": "Lemari A - Rak 2",
+      "tahun": 2021,
+      "kondisi": "Rusak Ringan",
+      "jumlah": 3,
+      "keterangan": "Port PoE LAN kadang flapping bila kabel panjang > 30 meter"
+    },
+    {
+      "id": "TKJ-012",
+      "kode_aset": "TKJ/SWT/19/012",
+      "nama_alat": "D-Link DGS-1016D 16-Port Gigabit Unmanaged",
+      "kategori": "Switch",
+      "merk": "D-Link",
+      "lokasi": "Lemari B - Rak Bawah",
+      "tahun": 2019,
+      "kondisi": "Rusak Berat",
+      "jumlah": 1,
+      "keterangan": "Power supply internal mati total terkena lonjakan petir"
+    },
+    {
+      "id": "TKJ-013",
+      "kode_aset": "TKJ/TLS/22/013",
+      "nama_alat": "Noyafa NF-8601S Multifunction Network Cable Tester",
+      "kategori": "Tools Jaringan",
+      "merk": "Noyafa",
+      "lokasi": "Meja Instruktur",
+      "tahun": 2022,
+      "kondisi": "Baik",
+      "jumlah": 2,
+      "keterangan": "Tes panjang kabel, PoE ping, port flash, wiremap LCD warna"
+    },
+    {
+      "id": "TKJ-014",
+      "kode_aset": "TKJ/WAP/24/014",
+      "nama_alat": "Ruijie Reyee RG-RAP2200(E) AC1300 Wi-Fi 5 AP",
+      "kategori": "Wireless AP",
+      "merk": "Ruijie",
+      "lokasi": "Plafon Lab Timur",
+      "tahun": 2024,
+      "kondisi": "Baik",
+      "jumlah": 2,
+      "keterangan": "Cloud Mesh Auto-Organizing Network, 1167Mbps throughput"
+    }
+  ]
+}
